@@ -12,11 +12,11 @@
 <p>F7: Room selection screen </p>
 <p>F8: Newsfeed </p>
 
-**Non-functional Requirements: **
+<b>Non-functional Requirements: </b>
 <p>NF1: User data is hashed and kept safe </p>
 <p>NF2: Data collected is sanitized and able to be used to train machine learning algorithms </p>
 
-**Hardware **
+<b>Hardware </b>
 raspberry pi- Monitor congestion level, the brain of the operation
 -Ask how many devices a person has on them
 Particle zion (Micro Contro)- Monitoring temp, humidity, sound level
