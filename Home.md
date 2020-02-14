@@ -1,8 +1,9 @@
 Welcome to the Spotafinder-CSCI152-Project wiki!
-Functionalities:
+
+Functional Requirements:
 
 Front end
-F1:Book rooms
+<p>F1:Book rooms</p>
 F2:control rooms 
 F3: Messaging -contact person who booked
 F4: levels of peak congestion through machine learning
