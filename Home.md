@@ -2,10 +2,10 @@
 
 **Functional Requirements:**
 
-<p>F1: Book rooms</p>
-<p>F2: Control rooms </p>
-<p>F3: Messaging -contact person who booked </p>
-<p>F4: levels of peak congestion through machine learning </p>
+<p>F1: Book Study Rooms </p>
+<p>F2: Control Rooms (Lights and Temperature) </p>
+<p>F3: Messaging - contact person who booked a room </p>
+<p>F4: Levels of peak congestion/temp/noise through machine learning </p>
 <p>Addons: </p>
 <p>F5: Maybe friends list </p>
 <p>F6: Congestion tracker heat map </p>
@@ -15,6 +15,8 @@
 <b>Non-functional Requirements: </b>
 <p>NF1: User data is hashed and kept safe </p>
 <p>NF2: Data collected is sanitized and able to be used to train machine learning algorithms </p>
+<p>NF3: Pricing of hardware is minimal </p>
+<p>NF4: Hardware is easily portable and discreet</p>
 
 <b>Hardware </b>
 raspberry pi- Monitor congestion level, the brain of the operation
