@@ -16,7 +16,7 @@
 <p>NF1: User data is hashed and kept safe </p>
 <p>NF2: Data collected is sanitized and able to be used to train machine learning algorithms </p>
 
-****Hardware ****
+**Hardware **
 raspberry pi- Monitor congestion level, the brain of the operation
 -Ask how many devices a person has on them
 Particle zion (Micro Contro)- Monitoring temp, humidity, sound level
