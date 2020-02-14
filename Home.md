@@ -1,8 +1,7 @@
-Welcome to the Spotafinder-CSCI152-Project wiki!
+**Welcome to the Spotafinder-CSCI152-Project wiki!**
 
-Functional Requirements:
+**Functional Requirements:**
 
-<p>Front end </p>
 <p>F1: Book rooms</p>
 <p>F2: Control rooms </p>
 <p>F3: Messaging -contact person who booked </p>
@@ -13,11 +12,11 @@ Functional Requirements:
 <p>F7: Room selection screen </p>
 <p>F8: Newsfeed </p>
 
-<p>Non-functional Requirements: </p>
+**Non-functional Requirements: **
 <p>NF1: User data is hashed and kept safe </p>
 <p>NF2: Data collected is sanitized and able to be used to train machine learning algorithms </p>
 
-Hardware 
+****Hardware ****
 raspberry pi- Monitor congestion level, the brain of the operation
 -Ask how many devices a person has on them
 Particle zion (Micro Contro)- Monitoring temp, humidity, sound level
