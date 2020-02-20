@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/wiki/vincetrien-ngo/Spotafinder/images/WireFrame%20-%20Spotafinder.png)
