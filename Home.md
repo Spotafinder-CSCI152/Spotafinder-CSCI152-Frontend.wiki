@@ -21,6 +21,13 @@
 <b>Hardware </b>
 raspberry pi- Monitor congestion level, the brain of the operation
 -Ask how many devices a person has on them
-Particle zion (Micro Contro)- Monitoring temp, humidity, sound level
+Particle xenon (Micro Contro)- Monitoring temp, humidity, sound level
+-Sensors: SHT15 for temp and humidity and mic for sound level
 Add-ons:
 Actuators- controlling lights temp, etc.
+
+<b>Platforms </b>
+Google Cloud Platform
+-Machine Learning and data analytics
+Firebase
+-Data organization and storage
