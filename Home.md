@@ -7,7 +7,7 @@
 <p>F3: Messaging - contact person who booked a room </p>
 <p>F4: Levels of peak congestion/temp/noise through machine learning </p>
 <p>Addons: </p>
-<p>F5: Maybe friends list </p>
+<p>F5: friends list/contact list </p>
 <p>F6: Congestion tracker heat map </p>
 <p>F7: Room selection screen </p>
 <p>F8: Newsfeed </p>
